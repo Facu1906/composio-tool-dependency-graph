@@ -1,0 +1,38 @@
+{
+  "mode": "collected",
+  "generatedAt": "2026-05-13T22:02:57.823Z",
+  "projectRoot": "/Users/facundofranco/Downloads/dep-graph",
+  "outputDir": "/Users/facundofranco/Downloads/dep-graph/agent-sessions",
+  "windowMinutes": 90,
+  "cutoffTime": "2026-05-13T20:32:57.717Z",
+  "providers": {
+    "codex": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /Users/facundofranco/.codex/sessions",
+      "artifacts": []
+    },
+    "claude": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "No recent Claude sessions matched this project",
+      "artifacts": []
+    },
+    "opencode": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /Users/facundofranco/Library/Application Support/opencode/opencode.db",
+      "artifacts": []
+    },
+    "cursor": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "No Cursor workspaceStorage directory found",
+      "artifacts": []
+    }
+  },
+  "artifacts": [],
+  "totalArtifacts": 0,
+  "emptyUploadApproved": true,
+  "emptyUploadApprovedAt": "2026-05-13T22:03:18.221Z"
+}

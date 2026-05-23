@@ -1,0 +1,914 @@
+{
+  "summary": {
+    "tools": 100,
+    "dependencies": 151
+  },
+  "dependencies": [
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_ACL_DELETE",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_ACL_DELETE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_ACL_LIST",
+      "toTool": "GOOGLESUPER_ACL_DELETE",
+      "requiredParam": "rule_id",
+      "reason": "rule_id must be fetched via GOOGLESUPER_ACL_LIST before calling GOOGLESUPER_ACL_DELETE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_ACL_GET",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_ACL_GET"
+    },
+    {
+      "fromTool": "GOOGLESUPER_ACL_LIST",
+      "toTool": "GOOGLESUPER_ACL_GET",
+      "requiredParam": "rule_id",
+      "reason": "rule_id must be fetched via GOOGLESUPER_ACL_LIST before calling GOOGLESUPER_ACL_GET"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_ACL_INSERT",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_ACL_INSERT"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_ACL_LIST",
+      "requiredParam": "calendarId",
+      "reason": "calendarId must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_ACL_LIST"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_ACL_PATCH",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_ACL_PATCH"
+    },
+    {
+      "fromTool": "GOOGLESUPER_ACL_LIST",
+      "toTool": "GOOGLESUPER_ACL_PATCH",
+      "requiredParam": "rule_id",
+      "reason": "rule_id must be fetched via GOOGLESUPER_ACL_LIST before calling GOOGLESUPER_ACL_PATCH"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_ACL_UPDATE",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_ACL_UPDATE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_ACL_LIST",
+      "toTool": "GOOGLESUPER_ACL_UPDATE",
+      "requiredParam": "rule_id",
+      "reason": "rule_id must be fetched via GOOGLESUPER_ACL_LIST before calling GOOGLESUPER_ACL_UPDATE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_ACL_WATCH",
+      "requiredParam": "calendarId",
+      "reason": "calendarId must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_ACL_WATCH"
+    },
+    {
+      "fromTool": "GOOGLESUPER_PHOTOS_LIST_ALBUMS",
+      "toTool": "GOOGLESUPER_ADD_ENRICHMENT",
+      "requiredParam": "albumId",
+      "reason": "albumId must be fetched via GOOGLESUPER_PHOTOS_LIST_ALBUMS before calling GOOGLESUPER_ADD_ENRICHMENT"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_ADD_FILE_SHARING_PREFERENCE",
+      "requiredParam": "file_id",
+      "reason": "file_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_ADD_FILE_SHARING_PREFERENCE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_GMAIL_LIST_MESSAGES",
+      "toTool": "GOOGLESUPER_ADD_LABEL_TO_EMAIL",
+      "requiredParam": "message_id",
+      "reason": "message_id must be fetched via GOOGLESUPER_GMAIL_LIST_MESSAGES before calling GOOGLESUPER_ADD_LABEL_TO_EMAIL"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_ADD_PARENT",
+      "requiredParam": "fileId",
+      "reason": "fileId must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_ADD_PARENT"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_ADD_PROPERTY",
+      "requiredParam": "fileId",
+      "reason": "fileId must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_ADD_PROPERTY"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_ADD_SHEET",
+      "requiredParam": "spreadsheet_id",
+      "reason": "spreadsheet_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_ADD_SHEET"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_AGGREGATE_COLUMN_DATA",
+      "requiredParam": "spreadsheet_id",
+      "reason": "spreadsheet_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_AGGREGATE_COLUMN_DATA"
+    },
+    {
+      "fromTool": "GOOGLESUPER_SHEETS_GET_SPREADSHEET",
+      "toTool": "GOOGLESUPER_AGGREGATE_COLUMN_DATA",
+      "requiredParam": "sheet_name",
+      "reason": "sheet_name must be fetched via GOOGLESUPER_SHEETS_GET_SPREADSHEET before calling GOOGLESUPER_AGGREGATE_COLUMN_DATA"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_APPEND_DIMENSION",
+      "requiredParam": "spreadsheet_id",
+      "reason": "spreadsheet_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_APPEND_DIMENSION"
+    },
+    {
+      "fromTool": "GOOGLESUPER_SHEETS_GET_SPREADSHEET",
+      "toTool": "GOOGLESUPER_APPEND_DIMENSION",
+      "requiredParam": "sheet_id",
+      "reason": "sheet_id must be fetched via GOOGLESUPER_SHEETS_GET_SPREADSHEET before calling GOOGLESUPER_APPEND_DIMENSION"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_AUTO_RESIZE_DIMENSIONS",
+      "requiredParam": "spreadsheet_id",
+      "reason": "spreadsheet_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_AUTO_RESIZE_DIMENSIONS"
+    },
+    {
+      "fromTool": "GOOGLESUPER_PHOTOS_LIST_ALBUMS",
+      "toTool": "GOOGLESUPER_BATCH_ADD_MEDIA_ITEMS",
+      "requiredParam": "albumId",
+      "reason": "albumId must be fetched via GOOGLESUPER_PHOTOS_LIST_ALBUMS before calling GOOGLESUPER_BATCH_ADD_MEDIA_ITEMS"
+    },
+    {
+      "fromTool": "GOOGLESUPER_PHOTOS_LIST_MEDIA_ITEMS",
+      "toTool": "GOOGLESUPER_BATCH_ADD_MEDIA_ITEMS",
+      "requiredParam": "mediaItemIds",
+      "reason": "mediaItemIds must be fetched via GOOGLESUPER_PHOTOS_LIST_MEDIA_ITEMS before calling GOOGLESUPER_BATCH_ADD_MEDIA_ITEMS"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_BATCH_CLEAR_VALUES_BY_DATA_FILTER",
+      "requiredParam": "spreadsheetId",
+      "reason": "spreadsheetId must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_BATCH_CLEAR_VALUES_BY_DATA_FILTER"
+    },
+    {
+      "fromTool": "GOOGLESUPER_GMAIL_LIST_MESSAGES",
+      "toTool": "GOOGLESUPER_BATCH_DELETE_MESSAGES",
+      "requiredParam": "messageIds",
+      "reason": "messageIds must be fetched via GOOGLESUPER_GMAIL_LIST_MESSAGES before calling GOOGLESUPER_BATCH_DELETE_MESSAGES"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_BATCH_GET",
+      "requiredParam": "spreadsheet_id",
+      "reason": "spreadsheet_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_BATCH_GET"
+    },
+    {
+      "fromTool": "GOOGLESUPER_PHOTOS_LIST_MEDIA_ITEMS",
+      "toTool": "GOOGLESUPER_BATCH_GET_MEDIA_ITEMS",
+      "requiredParam": "mediaItemIds",
+      "reason": "mediaItemIds must be fetched via GOOGLESUPER_PHOTOS_LIST_MEDIA_ITEMS before calling GOOGLESUPER_BATCH_GET_MEDIA_ITEMS"
+    },
+    {
+      "fromTool": "GOOGLESUPER_GMAIL_LIST_MESSAGES",
+      "toTool": "GOOGLESUPER_BATCH_MODIFY_MESSAGES",
+      "requiredParam": "messageIds",
+      "reason": "messageIds must be fetched via GOOGLESUPER_GMAIL_LIST_MESSAGES before calling GOOGLESUPER_BATCH_MODIFY_MESSAGES"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_BATCH_UPDATE",
+      "requiredParam": "spreadsheet_id",
+      "reason": "spreadsheet_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_BATCH_UPDATE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_SHEETS_GET_SPREADSHEET",
+      "toTool": "GOOGLESUPER_BATCH_UPDATE",
+      "requiredParam": "sheet_name",
+      "reason": "sheet_name must be fetched via GOOGLESUPER_SHEETS_GET_SPREADSHEET before calling GOOGLESUPER_BATCH_UPDATE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_BATCH_UPDATE_VALUES_BY_DATA_FILTER",
+      "requiredParam": "spreadsheetId",
+      "reason": "spreadsheetId must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_BATCH_UPDATE_VALUES_BY_DATA_FILTER"
+    },
+    {
+      "fromTool": "GOOGLESUPER_TASKS_LIST_TASKLISTS",
+      "toTool": "GOOGLESUPER_BULK_INSERT_TASKS",
+      "requiredParam": "tasklist_id",
+      "reason": "tasklist_id must be fetched via GOOGLESUPER_TASKS_LIST_TASKLISTS before calling GOOGLESUPER_BULK_INSERT_TASKS"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_CALENDAR_LIST_DELETE",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_CALENDAR_LIST_DELETE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_CALENDAR_LIST_GET",
+      "requiredParam": "calendarId",
+      "reason": "calendarId must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_CALENDAR_LIST_GET"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_CALENDAR_LIST_PATCH",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_CALENDAR_LIST_PATCH"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_CALENDAR_LIST_UPDATE",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_CALENDAR_LIST_UPDATE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_CALENDARS_DELETE",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_CALENDARS_DELETE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_CALENDARS_UPDATE",
+      "requiredParam": "calendarId",
+      "reason": "calendarId must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_CALENDARS_UPDATE"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_CHANNELS_STOP",
+      "requiredParam": "resourceId",
+      "reason": "resourceId must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_CHANNELS_STOP"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_CLEAR_BASIC_FILTER",
+      "requiredParam": "spreadsheet_id",
+      "reason": "spreadsheet_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_CLEAR_BASIC_FILTER"
+    },
+    {
+      "fromTool": "GOOGLESUPER_SHEETS_GET_SPREADSHEET",
+      "toTool": "GOOGLESUPER_CLEAR_BASIC_FILTER",
+      "requiredParam": "sheet_id",
+      "reason": "sheet_id must be fetched via GOOGLESUPER_SHEETS_GET_SPREADSHEET before calling GOOGLESUPER_CLEAR_BASIC_FILTER"
+    },
+    {
+      "fromTool": "GOOGLESUPER_CALENDAR_LIST",
+      "toTool": "GOOGLESUPER_CLEAR_CALENDAR",
+      "requiredParam": "calendar_id",
+      "reason": "calendar_id must be fetched via GOOGLESUPER_CALENDAR_LIST before calling GOOGLESUPER_CLEAR_CALENDAR"
+    },
+    {
+      "fromTool": "GOOGLESUPER_TASKS_LIST_TASKLISTS",
+      "toTool": "GOOGLESUPER_CLEAR_TASKS",
+      "requiredParam": "tasklist",
+      "reason": "tasklist must be fetched via GOOGLESUPER_TASKS_LIST_TASKLISTS before calling GOOGLESUPER_CLEAR_TASKS"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_CLEAR_VALUES",
+      "requiredParam": "spreadsheet_id",
+      "reason": "spreadsheet_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_CLEAR_VALUES"
+    },
+    {
+      "fromTool": "GOOGLESUPER_DRIVE_FILE_LIST",
+      "toTool": "GOOGLESUPER_COPY_DOCUMENT",
+      "requiredParam": "document_id",
+      "reason": "document_id must be fetched via GOOGLESUPER_DRIVE_FILE_LIST before calling GOOGLESUPER_COPY_DOCUMENT"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORY_INVITATIONS",
+      "toTool": "GITHUB_ACCEPT_REPOSITORY_INVITATION",
+      "requiredParam": "invitation_id",
+      "reason": "invitation_id must be fetched via GITHUB_LIST_REPOSITORY_INVITATIONS before calling GITHUB_ACCEPT_REPOSITORY_INVITATION"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_APP_ACCESS_RESTRICTIONS",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_APP_ACCESS_RESTRICTIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_APP_ACCESS_RESTRICTIONS",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_APP_ACCESS_RESTRICTIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_BRANCHES",
+      "toTool": "GITHUB_ADD_APP_ACCESS_RESTRICTIONS",
+      "requiredParam": "branch",
+      "reason": "branch must be fetched via GITHUB_LIST_BRANCHES before calling GITHUB_ADD_APP_ACCESS_RESTRICTIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_A_REPOSITORY_COLLABORATOR",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_A_REPOSITORY_COLLABORATOR"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_A_REPOSITORY_COLLABORATOR",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_A_REPOSITORY_COLLABORATOR"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_A_REPOSITORY_COLLABORATOR",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_ADD_A_REPOSITORY_COLLABORATOR"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_ASSIGNEES_TO_AN_ISSUE",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_ASSIGNEES_TO_AN_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_ASSIGNEES_TO_AN_ISSUE",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_ASSIGNEES_TO_AN_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORY_ISSUES",
+      "toTool": "GITHUB_ADD_ASSIGNEES_TO_AN_ISSUE",
+      "requiredParam": "issue_number",
+      "reason": "issue_number must be fetched via GITHUB_LIST_REPOSITORY_ISSUES before calling GITHUB_ADD_ASSIGNEES_TO_AN_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_FIELD_TO_USER_PROJECT",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_ADD_FIELD_TO_USER_PROJECT"
+    },
+    {
+      "fromTool": "GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY",
+      "toTool": "GITHUB_ADD_FIELD_TO_USER_PROJECT",
+      "requiredParam": "project_number",
+      "reason": "project_number must be fetched via GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY before calling GITHUB_ADD_FIELD_TO_USER_PROJECT"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_ITEM_TO_USER_PROJECT",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_ADD_ITEM_TO_USER_PROJECT"
+    },
+    {
+      "fromTool": "GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY",
+      "toTool": "GITHUB_ADD_ITEM_TO_USER_PROJECT",
+      "requiredParam": "project_number",
+      "reason": "project_number must be fetched via GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY before calling GITHUB_ADD_ITEM_TO_USER_PROJECT"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_LABELS_TO_AN_ISSUE",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_LABELS_TO_AN_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_LABELS_TO_AN_ISSUE",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_LABELS_TO_AN_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORY_ISSUES",
+      "toTool": "GITHUB_ADD_LABELS_TO_AN_ISSUE",
+      "requiredParam": "issue_number",
+      "reason": "issue_number must be fetched via GITHUB_LIST_REPOSITORY_ISSUES before calling GITHUB_ADD_LABELS_TO_AN_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_ORG_RUNNER_LABELS",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_ORG_RUNNER_LABELS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_SELF_HOSTED_RUNNERS_FOR_A_REPOSITORY",
+      "toTool": "GITHUB_ADD_ORG_RUNNER_LABELS",
+      "requiredParam": "runner_id",
+      "reason": "runner_id must be fetched via GITHUB_LIST_SELF_HOSTED_RUNNERS_FOR_A_REPOSITORY before calling GITHUB_ADD_ORG_RUNNER_LABELS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_MEMBERSHIP_FOR_USER",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_OR_UPDATE_TEAM_MEMBERSHIP_FOR_USER"
+    },
+    {
+      "fromTool": "GITHUB_LIST_TEAMS",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_MEMBERSHIP_FOR_USER",
+      "requiredParam": "team_slug",
+      "reason": "team_slug must be fetched via GITHUB_LIST_TEAMS before calling GITHUB_ADD_OR_UPDATE_TEAM_MEMBERSHIP_FOR_USER"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_MEMBERSHIP_FOR_USER",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_ADD_OR_UPDATE_TEAM_MEMBERSHIP_FOR_USER"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_PROJECT_PERMISSIONS",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_OR_UPDATE_TEAM_PROJECT_PERMISSIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_TEAMS",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_PROJECT_PERMISSIONS",
+      "requiredParam": "team_slug",
+      "reason": "team_slug must be fetched via GITHUB_LIST_TEAMS before calling GITHUB_ADD_OR_UPDATE_TEAM_PROJECT_PERMISSIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_PROJECT_PERMISSIONS",
+      "requiredParam": "project_id",
+      "reason": "project_id must be fetched via GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY before calling GITHUB_ADD_OR_UPDATE_TEAM_PROJECT_PERMISSIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_REPOSITORY_PERMISSIONS",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_OR_UPDATE_TEAM_REPOSITORY_PERMISSIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_TEAMS",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_REPOSITORY_PERMISSIONS",
+      "requiredParam": "team_slug",
+      "reason": "team_slug must be fetched via GITHUB_LIST_TEAMS before calling GITHUB_ADD_OR_UPDATE_TEAM_REPOSITORY_PERMISSIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_REPOSITORY_PERMISSIONS",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_OR_UPDATE_TEAM_REPOSITORY_PERMISSIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_OR_UPDATE_TEAM_REPOSITORY_PERMISSIONS",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_OR_UPDATE_TEAM_REPOSITORY_PERMISSIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY",
+      "toTool": "GITHUB_ADD_PROJECT_COLLABORATOR",
+      "requiredParam": "project_id",
+      "reason": "project_id must be fetched via GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY before calling GITHUB_ADD_PROJECT_COLLABORATOR"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_PROJECT_COLLABORATOR",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_ADD_PROJECT_COLLABORATOR"
+    },
+    {
+      "fromTool": "GITHUB_LIST_APP_INSTALLATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_REPOSITORY_TO_APP_INSTALLATION",
+      "requiredParam": "installation_id",
+      "reason": "installation_id must be fetched via GITHUB_LIST_APP_INSTALLATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_REPOSITORY_TO_APP_INSTALLATION"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_REPOSITORY_TO_APP_INSTALLATION",
+      "requiredParam": "repository_id",
+      "reason": "repository_id must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_REPOSITORY_TO_APP_INSTALLATION"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_ACCESS",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_ACCESS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPO_SECRETS",
+      "toTool": "GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_ACCESS",
+      "requiredParam": "secret_name",
+      "reason": "secret_name must be fetched via GITHUB_LIST_REPO_SECRETS before calling GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_ACCESS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_ACCESS",
+      "requiredParam": "repository_id",
+      "reason": "repository_id must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_ACCESS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_VISIBILITY",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_VISIBILITY"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPO_SECRETS",
+      "toTool": "GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_VISIBILITY",
+      "requiredParam": "secret_name",
+      "reason": "secret_name must be fetched via GITHUB_LIST_REPO_SECRETS before calling GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_VISIBILITY"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_VISIBILITY",
+      "requiredParam": "repository_id",
+      "reason": "repository_id must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_VISIBILITY"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_RUNNER_LABELS",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_RUNNER_LABELS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_RUNNER_LABELS",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_RUNNER_LABELS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_SELF_HOSTED_RUNNERS_FOR_A_REPOSITORY",
+      "toTool": "GITHUB_ADD_RUNNER_LABELS",
+      "requiredParam": "runner_id",
+      "reason": "runner_id must be fetched via GITHUB_LIST_SELF_HOSTED_RUNNERS_FOR_A_REPOSITORY before calling GITHUB_ADD_RUNNER_LABELS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_SECRET",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_SECRET"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPO_SECRETS",
+      "toTool": "GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_SECRET",
+      "requiredParam": "secret_name",
+      "reason": "secret_name must be fetched via GITHUB_LIST_REPO_SECRETS before calling GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_SECRET"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_SECRET",
+      "requiredParam": "repository_id",
+      "reason": "repository_id must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_SECRET"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_VARIABLE",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_VARIABLE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_VARIABLE",
+      "requiredParam": "repository_id",
+      "reason": "repository_id must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_VARIABLE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPO_SECRETS",
+      "toTool": "GITHUB_ADD_SELECTED_REPOSITORY_TO_USER_SECRET",
+      "requiredParam": "secret_name",
+      "reason": "secret_name must be fetched via GITHUB_LIST_REPO_SECRETS before calling GITHUB_ADD_SELECTED_REPOSITORY_TO_USER_SECRET"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_SELECTED_REPOSITORY_TO_USER_SECRET",
+      "requiredParam": "repository_id",
+      "reason": "repository_id must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_SELECTED_REPOSITORY_TO_USER_SECRET"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_STATUS_CHECK_CONTEXTS",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_STATUS_CHECK_CONTEXTS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_STATUS_CHECK_CONTEXTS",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_STATUS_CHECK_CONTEXTS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_BRANCHES",
+      "toTool": "GITHUB_ADD_STATUS_CHECK_CONTEXTS",
+      "requiredParam": "branch",
+      "reason": "branch must be fetched via GITHUB_LIST_BRANCHES before calling GITHUB_ADD_STATUS_CHECK_CONTEXTS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORY_ISSUES",
+      "toTool": "GITHUB_ADD_SUB_ISSUE",
+      "requiredParam": "issue_id",
+      "reason": "issue_id must be fetched via GITHUB_LIST_REPOSITORY_ISSUES before calling GITHUB_ADD_SUB_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_TEAM_ACCESS_RESTRICTIONS",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_TEAM_ACCESS_RESTRICTIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_TEAM_ACCESS_RESTRICTIONS",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_TEAM_ACCESS_RESTRICTIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_BRANCHES",
+      "toTool": "GITHUB_ADD_TEAM_ACCESS_RESTRICTIONS",
+      "requiredParam": "branch",
+      "reason": "branch must be fetched via GITHUB_LIST_BRANCHES before calling GITHUB_ADD_TEAM_ACCESS_RESTRICTIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_USER_ACCESS_RESTRICTIONS",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_USER_ACCESS_RESTRICTIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_USER_ACCESS_RESTRICTIONS",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_ADD_USER_ACCESS_RESTRICTIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_BRANCHES",
+      "toTool": "GITHUB_ADD_USER_ACCESS_RESTRICTIONS",
+      "requiredParam": "branch",
+      "reason": "branch must be fetched via GITHUB_LIST_BRANCHES before calling GITHUB_ADD_USER_ACCESS_RESTRICTIONS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ADD_USERS_TO_CODESPACES_ACCESS_FOR_ORGANIZATION",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ADD_USERS_TO_CODESPACES_ACCESS_FOR_ORGANIZATION"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_APPROVE_WORKFLOW_RUN_FOR_FORK_PULL_REQUEST",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_APPROVE_WORKFLOW_RUN_FOR_FORK_PULL_REQUEST"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_APPROVE_WORKFLOW_RUN_FOR_FORK_PULL_REQUEST",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_APPROVE_WORKFLOW_RUN_FOR_FORK_PULL_REQUEST"
+    },
+    {
+      "fromTool": "GITHUB_LIST_WORKFLOW_RUNS_FOR_A_REPOSITORY",
+      "toTool": "GITHUB_APPROVE_WORKFLOW_RUN_FOR_FORK_PULL_REQUEST",
+      "requiredParam": "run_id",
+      "reason": "run_id must be fetched via GITHUB_LIST_WORKFLOW_RUNS_FOR_A_REPOSITORY before calling GITHUB_APPROVE_WORKFLOW_RUN_FOR_FORK_PULL_REQUEST"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_TEAM",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_TEAM"
+    },
+    {
+      "fromTool": "GITHUB_LIST_TEAMS",
+      "toTool": "GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_TEAM",
+      "requiredParam": "team_slug",
+      "reason": "team_slug must be fetched via GITHUB_LIST_TEAMS before calling GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_TEAM"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ROLES_FOR_AN_ORGANIZATION",
+      "toTool": "GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_TEAM",
+      "requiredParam": "role_id",
+      "reason": "role_id must be fetched via GITHUB_LIST_ROLES_FOR_AN_ORGANIZATION before calling GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_TEAM"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_USER",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_USER"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_USER",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_USER"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ROLES_FOR_AN_ORGANIZATION",
+      "toTool": "GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_USER",
+      "requiredParam": "role_id",
+      "reason": "role_id must be fetched via GITHUB_LIST_ROLES_FOR_AN_ORGANIZATION before calling GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_USER"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_BLOCK_USER",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_BLOCK_USER"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_BLOCK_USER_FROM_ORGANIZATION",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_BLOCK_USER_FROM_ORGANIZATION"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_BLOCK_USER_FROM_ORGANIZATION",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_BLOCK_USER_FROM_ORGANIZATION"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CANCEL_GITHUB_PAGES_DEPLOYMENT",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CANCEL_GITHUB_PAGES_DEPLOYMENT"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CANCEL_GITHUB_PAGES_DEPLOYMENT",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_CANCEL_GITHUB_PAGES_DEPLOYMENT"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CANCEL_WORKFLOW_RUN",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CANCEL_WORKFLOW_RUN"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CANCEL_WORKFLOW_RUN",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_CANCEL_WORKFLOW_RUN"
+    },
+    {
+      "fromTool": "GITHUB_LIST_WORKFLOW_RUNS_FOR_A_REPOSITORY",
+      "toTool": "GITHUB_CANCEL_WORKFLOW_RUN",
+      "requiredParam": "run_id",
+      "reason": "run_id must be fetched via GITHUB_LIST_WORKFLOW_RUNS_FOR_A_REPOSITORY before calling GITHUB_CANCEL_WORKFLOW_RUN"
+    },
+    {
+      "fromTool": "GITHUB_LIST_GISTS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_GIST_IS_STARRED",
+      "requiredParam": "gist_id",
+      "reason": "gist_id must be fetched via GITHUB_LIST_GISTS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_GIST_IS_STARRED"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_PULL_REQUEST_HAS_BEEN_MERGED",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_PULL_REQUEST_HAS_BEEN_MERGED"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_PULL_REQUEST_HAS_BEEN_MERGED",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_PULL_REQUEST_HAS_BEEN_MERGED"
+    },
+    {
+      "fromTool": "GITHUB_LIST_PULL_REQUESTS",
+      "toTool": "GITHUB_CHECK_IF_PULL_REQUEST_HAS_BEEN_MERGED",
+      "requiredParam": "pull_number",
+      "reason": "pull_number must be fetched via GITHUB_LIST_PULL_REQUESTS before calling GITHUB_CHECK_IF_PULL_REQUEST_HAS_BEEN_MERGED"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED_TO_ISSUE",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED_TO_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED_TO_ISSUE",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED_TO_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORY_ISSUES",
+      "toTool": "GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED_TO_ISSUE",
+      "requiredParam": "issue_number",
+      "reason": "issue_number must be fetched via GITHUB_LIST_REPOSITORY_ISSUES before calling GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED_TO_ISSUE"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_FOLLOWS_ANOTHER_USER",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_FOLLOWS_ANOTHER_USER"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_IS_BLOCKED_BY_AUTHENTICATED_USER",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_IS_BLOCKED_BY_AUTHENTICATED_USER"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_IS_BLOCKED_BY_ORGANIZATION",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_IS_BLOCKED_BY_ORGANIZATION"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_IS_BLOCKED_BY_ORGANIZATION",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_IS_BLOCKED_BY_ORGANIZATION"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_IS_REPOSITORY_COLLABORATOR",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_IS_REPOSITORY_COLLABORATOR"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_IS_REPOSITORY_COLLABORATOR",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_IS_REPOSITORY_COLLABORATOR"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_IF_USER_IS_REPOSITORY_COLLABORATOR",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_IF_USER_IS_REPOSITORY_COLLABORATOR"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_PERSON_FOLLOWED_BY_AUTH_USER",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_PERSON_FOLLOWED_BY_AUTH_USER"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_PRIVATE_VULNERABILITY_REPORTING_STATUS",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_PRIVATE_VULNERABILITY_REPORTING_STATUS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_PRIVATE_VULNERABILITY_REPORTING_STATUS",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_CHECK_PRIVATE_VULNERABILITY_REPORTING_STATUS"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_PUBLIC_ORGANIZATION_MEMBERSHIP_FOR_USER",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_PUBLIC_ORGANIZATION_MEMBERSHIP_FOR_USER"
+    },
+    {
+      "fromTool": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_PUBLIC_ORGANIZATION_MEMBERSHIP_FOR_USER",
+      "requiredParam": "username",
+      "reason": "username must be fetched via GITHUB_GET_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_PUBLIC_ORGANIZATION_MEMBERSHIP_FOR_USER"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_PROJECT",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_PROJECT"
+    },
+    {
+      "fromTool": "GITHUB_LIST_TEAMS",
+      "toTool": "GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_PROJECT",
+      "requiredParam": "team_slug",
+      "reason": "team_slug must be fetched via GITHUB_LIST_TEAMS before calling GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_PROJECT"
+    },
+    {
+      "fromTool": "GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY",
+      "toTool": "GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_PROJECT",
+      "requiredParam": "project_id",
+      "reason": "project_id must be fetched via GITHUB_LIST_PROJECTS_FOR_A_REPOSITORY before calling GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_PROJECT"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_REPOSITORY",
+      "requiredParam": "org",
+      "reason": "org must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_REPOSITORY"
+    },
+    {
+      "fromTool": "GITHUB_LIST_TEAMS",
+      "toTool": "GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_REPOSITORY",
+      "requiredParam": "team_slug",
+      "reason": "team_slug must be fetched via GITHUB_LIST_TEAMS before calling GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_REPOSITORY"
+    },
+    {
+      "fromTool": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_REPOSITORY",
+      "requiredParam": "owner",
+      "reason": "owner must be fetched via GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER before calling GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_REPOSITORY"
+    },
+    {
+      "fromTool": "GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER",
+      "toTool": "GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_REPOSITORY",
+      "requiredParam": "repo",
+      "reason": "repo must be fetched via GITHUB_LIST_REPOSITORIES_FOR_AUTHENTICATED_USER before calling GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_REPOSITORY"
+    }
+  ]
+}
